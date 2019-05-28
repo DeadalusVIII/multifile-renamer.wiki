@@ -2,7 +2,7 @@
 The download file is simply a .zip containing a portable version of the application. It does not require any installation in order to be used.
 
 # Requirements
-This software requires the .NET Framework 2.0 to work. If you do not yet have it installed yet on your system, you can download it from here.
+This software requires the .NET Framework 2.0 to work. If you do not yet have it installed yet on your system, you can download it from [here](http://www.microsoft.com/en-us/download/details.aspx?id=19).
 
 # How to use
 Due to the program’s simplicity, no help file has been included. You can start the application by double-clicking the "MultiFile Renamer.exe" executable file.
